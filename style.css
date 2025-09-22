@@ -1,0 +1,25 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin: 20px;
+  background: #f7f7f7;
+}
+
+h1 {
+  color: #333;
+}
+
+section {
+  background: white;
+  padding: 20px;
+  margin: 15px auto;
+  width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#qrResult img {
+  margin-top: 15px;
+  width: 200px;
+  height: 200px;
+}
